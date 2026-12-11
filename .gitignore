@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.bak
+.mcp_secret
+.mcp_password
+.mcp_oauth_state.json
+.mcp_profiles.json
+.mcp_gpu_queue.json
+.mcp_outputs/
+.mcp_snapshots/
+mcp_audit.log
